@@ -1,5 +1,6 @@
 {
   "name": "custix-ai",
+  "account_id": "790369fbd60bd3d4d6e34bacbd0c854d",
   "main": ".open-next/worker.js",
   "assets": {
     "directory": ".open-next/assets",
